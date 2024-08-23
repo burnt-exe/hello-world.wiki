@@ -1,0 +1,38 @@
+= Repository Structure =
+
+Understanding the structure of the **Hello-World** repository is essential for navigating and contributing effectively. This page breaks down the key components of the repository.
+
+== Top-Level Directories ==
+* **/src**: This directory contains the source code for the project. It is where you’ll find the main program files.
+  * **/main**: Houses the main application code.
+  * **/test**: Contains unit tests for the application.
+* **/docs**: Contains documentation files that provide more detailed explanations of the project's features, setup instructions, and more.
+* **/scripts**: This directory includes scripts used for automation, such as deployment or setup scripts.
+* **/config**: Stores configuration files that manage various aspects of the application, such as environment settings.
+
+== Key Files ==
+* **README.md**: The main introduction to the project. This file contains an overview of the project, setup instructions, and how to contribute.
+* **.gitignore**: Specifies which files and directories Git should ignore when committing changes.
+* **LICENSE**: Details the licensing agreement for using and contributing to the project.
+* **CONTRIBUTING.md**: Provides guidelines for contributing to the project, including coding standards, commit message conventions, and the pull request process.
+
+== Branches ==
+* **main**: The primary branch that contains the stable code ready for production.
+* **develop**: A branch where the latest development changes are merged before being pushed to `main`.
+* **feature/*:** Branches prefixed with `feature/` are used for developing new features. These are merged into `develop` when ready.
+
+== Workflow ==
+The workflow for contributing to the repository typically follows these steps:
+1. **Fork and Clone**: Start by forking the repository and cloning it to your local machine.
+2. **Create a Branch**: Create a new branch for your feature or bug fix.
+3. **Make Changes**: Edit the files or add new files as needed.
+4. **Commit and Push**: Commit your changes with a descriptive message and push them to your branch.
+5. **Create a Pull Request**: Submit a pull request to merge your changes into the `develop` branch.
+
+== Contributing to Documentation ==
+Documentation is just as important as the code itself. You can contribute to the `/docs` directory by:
+* **Improving existing documentation**.
+* **Adding new tutorials or guides**.
+* **Fixing typos or formatting issues**.
+
+For more details on how to contribute, refer to the [Contributions](#) page.

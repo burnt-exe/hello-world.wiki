@@ -35,16 +35,13 @@ The **Hello-World** repository is organized into the following sections:
 Visual learning aids are crucial for understanding complex concepts. Below are some sourced images and icons that will help you better understand the structure and usage of GitHub:
 
 * '''GitHub Logo:'''
-  [[File:https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png|center|thumb|250px|GitHub Logo]]
-  (Sourced from [GitHub's Official Media Kit](https://github.com/logos))
+  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub Logo" style="width:250px;"/>
 
 * '''Pull Request Workflow:'''
-  [[File:https://docs.github.com/assets/images/help/pull_requests/pull-request-workflow.png|center|thumb|250px|Pull Request Workflow]]
-  (Sourced from [GitHub Docs](https://docs.github.com/en/pull-requests))
+  <img src="https://docs.github.com/assets/images/help/pull_requests/pull-request-workflow.png" alt="Pull Request Workflow" style="width:250px;"/>
 
 * '''Markdown Syntax Guide:'''
-  [[File:https://www.markdownguide.org/assets/images/markdown-guide-small.png|center|thumb|250px|Markdown Syntax Guide]]
-  (Sourced from [Markdown Guide](https://www.markdownguide.org))
+  <img src="https://www.markdownguide.org/assets/images/markdown-guide-small.png" alt="Markdown Syntax Guide" style="width:250px;"/>
 
 == Contributions ==
 We welcome contributions to this wiki! To suggest edits or add new content, please follow these steps:

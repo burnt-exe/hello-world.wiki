@@ -1,14 +1,5 @@
 = Welcome to the Hello-World Wiki =
 
-== Contents ==
-* [[#Overview|Overview]]
-* [[#Getting_Started|Getting Started]]
-* [[#Repository_Structure|Repository Structure]]
-* [[#Educational_Resources|Educational Resources]]
-* [[#Media_and_Visuals|Media and Visuals]]
-* [[#Contributions|Contributions]]
-* [[#Contact_and_Support|Contact and Support]]
-
 == Overview ==
 Welcome to the official wiki for the **Hello-World** repository, maintained by the Burnt-Exe community. This page serves as an educational and informational resource, providing you with all the necessary details to get started, contribute, and explore this repository.
 

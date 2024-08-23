@@ -1,0 +1,32 @@
+This command will create a local copy of the repository on your computer. 3. Navigate to the Directory:
+
+bash
+Copy code
+cd hello-world
+Open the Project in Your Text Editor:
+bash
+Copy code
+code .
+This command will open the project in Visual Studio Code.
+== Making Your First Contribution ==
+
+Create a New Branch:
+bash
+Copy code
+git checkout -b my-first-branch
+Make Changes: Edit any file in the repository or add a new file to contribute.
+Commit Your Changes:
+bash
+Copy code
+git add .
+git commit -m "Added a new feature"
+Push Your Changes:
+bash
+Copy code
+git push origin my-first-branch
+Create a Pull Request: Go to your repository on GitHub and click "Compare & pull request" to submit your changes for review.
+== Additional Resources ==
+
+[GitHub Docs: Getting Started](https://docs.github.com/en/get-started)
+[Setting Up Git](https://docs.github.com/en/get-started/quickstart/set-up-git)
+[Making Your First Pull Request](https://www.atlassian.com/git/tutorials/making-a-pull-request)

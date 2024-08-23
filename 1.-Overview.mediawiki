@@ -1,4 +1,4 @@
-= Overview =
+== [[#1. Overview|1. Overview]] ==
 
 Welcome to the **Hello-World Wiki**. This wiki serves as a central repository of information for the **Hello-World** project, a foundational exercise aimed at developers of all skill levels to get acquainted with the basics of programming, version control, and collaborative software development.
 

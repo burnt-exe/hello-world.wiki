@@ -1,0 +1,61 @@
+Welcome to the hello-world wiki!
+= Welcome to the Hello-World Wiki =
+
+== Overview ==
+Welcome to the official wiki for the **Hello-World** repository, maintained by the Burnt-Exe community. This page serves as an educational and informational resource, providing you with all the necessary details to get started, contribute, and explore this repository. 
+
+The **Hello-World** project is an introductory programming exercise designed to familiarize you with the basics of coding, version control, and collaborative development. Whether you're a beginner or a seasoned developer, this guide will help you navigate through the repository and get the most out of your experience.
+
+== Getting Started ==
+To begin your journey with the **Hello-World** repository, visit the following resources:
+* [GitHub Docs: Get Started](https://docs.github.com/en/get-started)
+* [Start Your GitHub Journey](https://docs.github.com/en/get-started/start-your-journey)
+
+These guides provide comprehensive steps on setting up your GitHub account, creating repositories, and contributing to open-source projects.
+
+== Repository Structure ==
+The **Hello-World** repository is organized into the following sections:
+* '''Code:''' Browse through the source code, understand the project structure, and contribute by creating pull requests.
+* '''Issues:''' Report bugs, request features, or track the status of ongoing issues.
+* '''Pull Requests:''' Review and merge code changes submitted by contributors.
+* '''Actions:''' Automate workflows and CI/CD pipelines directly within the repository.
+* '''Projects:''' Manage tasks, timelines, and deliverables using GitHub Projects.
+* '''Wiki:''' Explore detailed documentation, tutorials, and guides here.
+
+== Educational Resources ==
+* '''[Introduction to GitHub](https://docs.github.com/en/get-started)'''
+  A beginner-friendly guide to understanding the basics of GitHub and version control.
+  
+* '''[Markdown Guide](https://www.markdownguide.org)'''
+  Learn how to format text and documents using Markdown, a lightweight markup language.
+
+* '''[Collaborating with Pull Requests](https://docs.github.com/en/pull-requests)'''
+  Understand the process of contributing to projects via pull requests, including reviewing, merging, and resolving conflicts.
+
+== Media and Visuals ==
+Visual learning aids are crucial for understanding complex concepts. Below are some sourced images and icons that will help you better understand the structure and usage of GitHub:
+
+* '''GitHub Logo:'''
+  [[File:GitHub-Logo.png|center|thumb|250px|GitHub Logo]] 
+  (Sourced from [GitHub's Official Media Kit](https://github.com/logos))
+
+* '''Pull Request Workflow:'''
+  [[File:Pull-Request-Workflow.gif|center|thumb|250px|Pull Request Workflow]]
+  (Sourced from [GitHub Docs](https://docs.github.com/en/pull-requests))
+
+* '''Markdown Syntax Guide:'''
+  [[File:Markdown-Syntax.png|center|thumb|250px|Markdown Syntax Guide]]
+  (Sourced from [Markdown Guide](https://www.markdownguide.org))
+
+== Contributions ==
+We welcome contributions to this wiki! To suggest edits or add new content, please follow these steps:
+# Fork the repository.
+# Create a new branch for your wiki edits.
+# Make your changes and submit a pull request for review.
+
+For more details, refer to the [Contributing Guide](https://docs.github.com/en/get-started/quickstart/contributing-to-projects) on GitHub.
+
+== Contact and Support ==
+If you have any questions or need assistance, feel free to open an issue in the repository or contact the project maintainers.
+
+Happy coding!

@@ -1,6 +1,6 @@
 = Welcome to the Hello-World Wiki =
 
-== Overview ==
+== [[Home Page#Overview|Overview]] ==
 Welcome to the official wiki for the **Hello-World** repository, maintained by the Burnt-Exe community. This page serves as an educational and informational resource, providing you with all the necessary details to get started, contribute, and explore this repository.
 
 The **Hello-World** project is an introductory programming exercise designed to familiarize you with the basics of coding, version control, and collaborative development. Whether you're a beginner or a seasoned developer, this guide will help you navigate through the repository and get the most out of your experience.

@@ -31,6 +31,9 @@ The **Hello-World** repository is organized into the following sections:
 * '''[Collaborating with Pull Requests](https://docs.github.com/en/pull-requests)'''
   Understand the process of contributing to projects via pull requests, including reviewing, merging, and resolving conflicts.
 
+* '''[Making a Pull Request (Atlassian Guide)](https://www.atlassian.com/git/tutorials/making-a-pull-request)'''
+  A detailed tutorial by Atlassian on making a pull request, which includes best practices and tips for successful collaboration.
+
 == Media and Visuals ==
 Visual learning aids are crucial for understanding complex concepts. Below are some sourced images and icons that will help you better understand the structure and usage of GitHub:
 

@@ -1,0 +1,43 @@
+= Educational Resources =
+
+This page is dedicated to providing educational resources for those who are new to programming or GitHub. Below you will find a list of tutorials, guides, and references to help you along your journey.
+
+== Introductory Guides ==
+* **[Introduction to GitHub](https://docs.github.com/en/get-started)**
+  * This guide covers the basics of GitHub, including setting up your profile, understanding repositories, and contributing to projects.
+* **[Hello World Tutorial](https://guides.github.com/activities/hello-world/)**
+  * A step-by-step guide on how to create your first repository, make a commit, and open a pull request.
+* **[Markdown Guide](https://www.markdownguide.org)**
+  * Learn how to write and format text using Markdown, a simple and widely-used markup language on GitHub.
+
+== Programming Tutorials ==
+* **[Python for Beginners](https://www.learnpython.org/)**
+  * An interactive Python tutorial for beginners. Start coding right away in your browser.
+* **[JavaScript Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)**
+  * A tutorial on the basics of JavaScript, one of the most popular programming languages for web development.
+* **[Java Programming Basics](https://www.codecademy.com/learn/learn-java)**
+  * An introductory course on Java, suitable for beginners looking to learn this powerful language.
+
+== Git and Version Control ==
+* **[Pro Git Book](https://git-scm.com/book/en/v2)**
+  * A comprehensive book that covers everything you need to know about Git, from the basics to advanced topics.
+* **[Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials)**
+  * A series of tutorials that teach you how to use Git, manage branches, and collaborate with others.
+* **[GitHub Learning Lab](https://lab.github.com/)**
+  * An interactive platform offering hands-on tutorials for learning GitHub, Git, and more.
+
+== Open Source Contributions ==
+* **[How to Contribute to Open Source](https://opensource.guide/how-to-contribute/)**
+  * A guide to understanding the process of contributing to open source projects, including finding a project, making contributions, and submitting pull requests.
+* **[First Contributions](https://github.com/firstcontributions/first-contributions)**
+  * A project designed to help beginners make their first open-source contribution. The tutorial walks you through the steps of forking a repository, making changes, and submitting a pull request.
+
+== Best Practices ==
+* **[GitHub Flow](https://guides.github.com/introduction/flow/)**
+  * Learn the GitHub Flow, a branch-based workflow that encourages collaboration and streamlines the process of working on projects.
+* **[Code Review Guidelines](https://github.com/thoughtbot/guides/tree/main/code-review)**
+  * A set of guidelines for performing code reviews, ensuring quality, and maintaining coding standards within a project.
+* **[Writing Good Commit Messages](https://cbea.ms/git-commit/)**
+  * Tips on writing clear and effective commit messages to make your version history easier to understand.
+
+These resources are curated to help you build a solid foundation in programming and version control, and to support your journey in contributing to the **Hello-World** project and beyond.

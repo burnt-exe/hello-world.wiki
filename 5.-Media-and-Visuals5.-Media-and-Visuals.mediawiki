@@ -1,0 +1,41 @@
+= Media and Visuals =
+
+This page contains a collection of visual resources designed to aid your understanding of the **Hello-World** project and the concepts it covers. Here you'll find diagrams, flowcharts, images, and video tutorials that complement the text-based documentation.
+
+== GitHub Workflow ==
+* **GitHub Logo**:
+  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub Logo" style="width:250px;"/>
+  *The official logo of GitHub, where the Hello-World project is hosted.*
+
+* **Pull Request Workflow**:
+  <img src="https://docs.github.com/assets/images/help/pull_requests/pull-request-workflow.png" alt="Pull Request Workflow" style="width:250px;"/>
+  *A diagram showing the pull request workflow, which is central to contributing to the project.*
+
+== Markdown Formatting ==
+* **Markdown Syntax Guide**:
+  <img src="https://www.markdownguide.org/assets/images/markdown-guide-small.png" alt="Markdown Syntax Guide" style="width:250px;"/>
+  *An overview of Markdown syntax, which is used for writing documentation in the project.*
+
+== Video Tutorials ==
+* **Introduction to GitHub**:
+  * [Getting Started with GitHub](https://www.youtube.com/watch?v=0fKg7e37bQE)
+    *A YouTube tutorial that walks you through the basics of setting up a GitHub account and creating your first repository.*
+  * [Understanding GitHub Pull Requests](https://www.youtube.com/watch?v=rgbCcBNZcdQ)
+    *This video explains how to create and review pull requests on GitHub.*
+
+* **Markdown Tutorial**:
+  * [Mastering Markdown](https://www.youtube.com/watch?v=HUBNt18RFbo)
+    *Learn how to use Markdown to write and format documents efficiently.*
+
+== Interactive Diagrams ==
+* **Git Branching Visualization**:
+  * [Interactive Git Branching](https://learngitbranching.js.org/)
+    *An interactive platform to visualize and practice Git branching.*
+
+== Licensing and Usage of Media ==
+All images and media used in this wiki are either sourced from the official GitHub documentation, licensed under Creative Commons, or created specifically for this project. If you use these resources outside of this project, please ensure you comply with the relevant licensing terms.
+
+== Contribution of Visual Resources ==
+If you would like to contribute additional media resources, please ensure that they are either original content or properly licensed. Submit your contributions via a pull request with appropriate attribution and licensing information.
+
+For assistance with creating visual content, refer to the [Contributions](#) page.

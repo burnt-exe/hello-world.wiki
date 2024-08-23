@@ -1,8 +1,7 @@
-Welcome to the hello-world wiki!
 = Welcome to the Hello-World Wiki =
 
 == Overview ==
-Welcome to the official wiki for the **Hello-World** repository, maintained by the Burnt-Exe community. This page serves as an educational and informational resource, providing you with all the necessary details to get started, contribute, and explore this repository. 
+Welcome to the official wiki for the **Hello-World** repository, maintained by the Burnt-Exe community. This page serves as an educational and informational resource, providing you with all the necessary details to get started, contribute, and explore this repository.
 
 The **Hello-World** project is an introductory programming exercise designed to familiarize you with the basics of coding, version control, and collaborative development. Whether you're a beginner or a seasoned developer, this guide will help you navigate through the repository and get the most out of your experience.
 
@@ -36,15 +35,15 @@ The **Hello-World** repository is organized into the following sections:
 Visual learning aids are crucial for understanding complex concepts. Below are some sourced images and icons that will help you better understand the structure and usage of GitHub:
 
 * '''GitHub Logo:'''
-  [[File:GitHub-Logo.png|center|thumb|250px|GitHub Logo]] 
+  [[File:https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png|center|thumb|250px|GitHub Logo]]
   (Sourced from [GitHub's Official Media Kit](https://github.com/logos))
 
 * '''Pull Request Workflow:'''
-  [[File:Pull-Request-Workflow.gif|center|thumb|250px|Pull Request Workflow]]
+  [[File:https://docs.github.com/assets/images/help/pull_requests/pull-request-workflow.png|center|thumb|250px|Pull Request Workflow]]
   (Sourced from [GitHub Docs](https://docs.github.com/en/pull-requests))
 
 * '''Markdown Syntax Guide:'''
-  [[File:Markdown-Syntax.png|center|thumb|250px|Markdown Syntax Guide]]
+  [[File:https://www.markdownguide.org/assets/images/markdown-guide-small.png|center|thumb|250px|Markdown Syntax Guide]]
   (Sourced from [Markdown Guide](https://www.markdownguide.org))
 
 == Contributions ==
